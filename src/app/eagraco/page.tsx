@@ -5,7 +5,7 @@ import {
   ArrowRight, ArrowUpRight, BarChart3, Bell, BriefcaseBusiness, Building2,
   CalendarDays, CheckCircle2, ChevronDown, CircleHelp, ClipboardList,
   Clock3, HardHat, LayoutDashboard, Menu, MessageCircle, Plus, Search,
-  Send, ShieldCheck, Sparkles, Users, Wrench, X, Zap
+  Send, ShieldCheck, Users, Wrench, X, Zap
 } from "lucide-react";
 import styles from "./eagraco.module.css";
 
@@ -95,6 +95,7 @@ export default function EagracoDemoPage() {
           <a href="#services" onClick={() => setView("website")}>Services</a>
           <a href="#projects" onClick={() => setView("website")}>Projects</a>
           <a href="#about" onClick={() => setView("website")}>About us</a>
+          <a href="#contact" onClick={() => setView("website")}>Contact</a>
           <button className={styles.navLink} onClick={() => setView("dashboard")}>Management demo</button>
         </nav>
         <button className={styles.headerCta} onClick={() => { setView("website"); setShowQuote(true); }}>Request a quote <ArrowUpRight size={16} /></button>
@@ -184,6 +185,18 @@ export default function EagracoDemoPage() {
           <section className={styles.ctaBand}>
             <div><div className={styles.eyebrowLight}>HAVE A PROJECT IN MIND?</div><h2>Let's build something<br/><em>that lasts.</em></h2></div>
             <button className={styles.lightButton} onClick={() => setShowQuote(true)}>Request a consultation <ArrowUpRight size={17}/></button>
+          </section>
+
+          <section className={styles.contactSection} id="contact">
+            <div><div className={styles.eyebrowDark}>CONTACT EAGRACO</div><h2>Let's talk about<br/><em>your next project.</em></h2><p>Use the published company contact details below. For a quotation, include your project location and a short description of the work required.</p></div>
+            <div className={styles.contactDetails}>
+              <a href="tel:+233322499798"><span>CALL</span><strong>0322 499 798</strong></a>
+              <a href="tel:+233273384137"><span>CALL</span><strong>0273 384 137</strong></a>
+              <a href="https://wa.me/233591485069" target="_blank" rel="noreferrer"><span>WHATSAPP</span><strong>0591 485 069 <ArrowUpRight size={15}/></strong></a>
+              <a href="https://www.eagraco.com" target="_blank" rel="noreferrer"><span>WEBSITE</span><strong>www.eagraco.com <ArrowUpRight size={15}/></strong></a>
+              <div className={styles.addressLine}><span>KUMASI</span><strong>P.O. Box KS 15262 · GPS: AK-612-1457 · Kumasi Adum</strong></div>
+              <div className={styles.addressLine}><span>ACCRA</span><strong>Asafomame Serwah Plaza · Spintex Road, Batsona</strong></div>
+            </div>
           </section>
           <footer className={styles.footer}>
             <div className={styles.footerBrand}><span className={styles.brandMark}><HardHat size={23}/></span><div><strong>EAGRACO</strong><small>COMPANY LIMITED</small></div></div>
